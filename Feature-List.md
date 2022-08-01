@@ -14,3 +14,4 @@
 ## 3. Channels
 * Logged in users will be able to create a channel to chat within the respective servers that they own
 * Logged in users will be able to edit and delete the channel with the server that they own
+* Channels will have a live chat box to message other users
