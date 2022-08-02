@@ -17,3 +17,6 @@
 
 ## Messages 
 * As a current user, I would like to send messages so that I can communicate with other people
+* As a current user, I would like to see other people's messages as well as my own in the chat I am in
+* As a current user, I would like to update my message if I make a typo or need to change it for any reason
+* As a current user, I would like to delete my message if I don't want that message to be seen anymore
