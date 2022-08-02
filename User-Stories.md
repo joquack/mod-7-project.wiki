@@ -14,3 +14,6 @@
 * People who join the server should be able to see different channels and chat in which one they want to.
 * As the server owner, I would like to update the channel information in case I need to change information
 * As the server owner, I would like to delete a channel if I feel like it is unnecessary
+
+## Messages 
+* As a current user, I would like to send messages so that I can communicate with other people
