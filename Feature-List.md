@@ -11,10 +11,10 @@
 * The owner of the server will be able to edit and delete their server
 * Once deleted, the channels and messages will be gone permanently 
 
-## 3. Channels BONUS/FUTURE FEATURE
+## 3. Messages
+* Logged in users will be able to send messages in any channel (or server default channel) to chat with people
+
+## 4. Channels BONUS/FUTURE FEATURE
 * Logged in users will be able to create a channel to chat within the respective servers that they own
 * Logged in users will be able to edit and delete the channel with the server that they own
 * Channels will have a live chat box to message other users
-
-## 4. Messages
-* Logged in users will be able to send messages in any channel (or server default channel) to chat with people
