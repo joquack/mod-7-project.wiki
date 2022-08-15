@@ -15,7 +15,7 @@
 * As a current user, I would like to update my message if I make a typo or need to change it for any reason
 * As a current user, I would like to delete my message if I don't want that message to be seen anymore
 
-## Channels
+## Channels BONUS
 * As the server owner, I would like to make different channels so that users can chat about specific things if they want to
 * People who join the server should be able to see different channels and chat in which one they want to.
 * As the server owner, I would like to update the channel information in case I need to change information
